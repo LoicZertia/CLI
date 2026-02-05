@@ -31,7 +31,7 @@ public class BookCsvStore {
         }
     }
 
-    public void saveBooks() {
+    public static void saveBooks() {
         Path p = Paths.get("data/books.csv");
 
         String[] header = {"id","title","author","isbn","totalCopies","availableCopies"};

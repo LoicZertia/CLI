@@ -42,7 +42,7 @@ public class LoanCsvStore {
         }
     }
 
-    public void saveLoans() {
+    public static void saveLoans() {
         Path p = Paths.get("data/loans.csv");
 
         String[] header = {"id","userId","bookId","loanDate","dueDate","returnDate"};
